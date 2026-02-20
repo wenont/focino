@@ -27,10 +27,6 @@ export const tasks = pgTable('tasks', {
   id: uuid('id').primaryKey().defaultRandom(),
   userId: uuid('user_id').references(() => users.id).notNull(),
   title: text('title').notNull(),
-  description: text('description'),
   status: taskStatusEnum('status').default('TODO').notNull(),
-  priority: integer('priority').default(0).notNull(),
-  dueDate: date('due_date'),
   createdAt: timestamp('created_at', { withTimezone: true, mode: 'date' }).defaultNow().notNull(),
-  updatedAt: timestamp('updated_at', { withTimezone: true, mode: 'date' }).defaultNow().notNull(),
 });
