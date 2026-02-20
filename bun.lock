@@ -4,12 +4,8 @@
   "workspaces": {
     "": {
       "name": "focino",
-      "dependencies": {
-        "pg": "^8.18.0",
-      },
       "devDependencies": {
         "@types/bun": "latest",
-        "@types/pg": "^8.16.0",
       },
       "peerDependencies": {
         "typescript": "^5",
@@ -22,10 +18,11 @@
         "@elysiajs/eden": "^1.4.8",
         "drizzle-orm": "^0.45.1",
         "elysia": "^1.4.25",
-        "postgres": "^3.4.8",
+        "pg": "^8.18.0",
       },
       "devDependencies": {
         "@types/bun": "latest",
+        "@types/pg": "^8.16.0",
         "drizzle-kit": "^0.31.9",
       },
       "peerDependencies": {
